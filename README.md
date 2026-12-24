@@ -3,7 +3,7 @@
 Pricing, inventory, and approvals in one calm, role-based workspace —
 with SLA risk visible before it breaches.
 
-[Live demo](https://taiwoayodeji.github.io/Opsboard-Workflow-Dashboard/) · [Portfolio case study](https://taiwoayodeji.github.io/)
+[Live demo](https://deji-taiwo.github.io/Opsboard-Workflow-Dashboard/) · [Portfolio case study](https://deji-taiwo.github.io/)
 
 ## Problem
 Ops teams juggle pricing, inventory, and approvals across siloed
@@ -35,4 +35,4 @@ Open `index.html` in a browser, or serve the folder:
 python3 -m http.server
 ```
 
-Built by Ayodeji Taiwo — Product Owner & Product Manager | Design-Led.
+Built by Deji Taiwo — Product Owner & Product Manager | Design-Led.
