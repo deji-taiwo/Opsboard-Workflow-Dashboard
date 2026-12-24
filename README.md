@@ -3,7 +3,7 @@
 Pricing, inventory, and approvals in one calm, role-based workspace —
 with SLA risk visible before it breaches.
 
-[Live demo](https://taiwoayodeji.github.io/Opsboard-Workflow-Dashboard/) · [Portfolio case study](https://muse.ai/s/portfolio-website-xpxx6xhxxnqxdbzxl/9QwUp22UAIGxINuoy-nEdXB322obtsU27erAl9Q9TOc)
+[Live demo](https://taiwoayodeji.github.io/Opsboard-Workflow-Dashboard/) · [Portfolio case study](https://taiwoayodeji.github.io/)
 
 ## Problem
 Ops teams juggle pricing, inventory, and approvals across siloed
